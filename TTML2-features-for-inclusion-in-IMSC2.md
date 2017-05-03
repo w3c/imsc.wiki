@@ -14,9 +14,17 @@ https://www.w3.org/TR/ttml2/#style-attribute-ruby
 
 https://www.w3.org/TR/ttml2/#style-attribute-rubyAlign
 
+## rubyOverhang
+
+https://www.w3.org/TR/ttml2/#style-attribute-rubyOverhang
+
 ## rubyPosition
 
 https://www.w3.org/TR/ttml2/#style-attribute-rubyPosition
+
+## rubyReserve
+
+https://www.w3.org/TR/ttml2/#style-attribute-rubyReserve
 
 ## textEmphasis
 
@@ -29,10 +37,6 @@ https://www.w3.org/TR/ttml2/#style-attribute-textOrientation
 ## fontKerning
 
 https://www.w3.org/TR/ttml2/#style-attribute-fontKerning
-
-## rubyReserve
-
-https://www.w3.org/TR/ttml2/#style-attribute-rubyReserve
 
 ## textCombine
 

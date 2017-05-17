@@ -56,7 +56,7 @@ https://www.w3.org/TR/ttml2/#style-attribute-textShadow
 	
 # Positioning
 	
-## Positioning of individual <p> and <div>
+## Positioning of individual `<p>` and `<div>`
 
 https://www.w3.org/TR/ttml2/#style-attribute-origin
 

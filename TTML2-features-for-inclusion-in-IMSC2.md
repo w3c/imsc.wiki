@@ -1,4 +1,6 @@
-The following lists TTML2 features currently intended for inclusion in IMSC2 (albeit perhaps in a constrained fashion). IMSC2 is intended to be a proper subset of TTML2. All IMSC1 features (including IMSC 1.0.1 features) are intended to be supported by IMSC2.
+Editor's list of TTML2 features intended for inclusion in IMSC2 (albeit perhaps in a constrained fashion).
+
+All IMSC1 features (including IMSC 1.0.1 features) are intended to be supported by IMSC2.
 
 # Japanese Script
 
@@ -53,12 +55,6 @@ https://www.w3.org/TR/ttml2/#style-attribute-disparity
 ## textShadow
 
 https://www.w3.org/TR/ttml2/#style-attribute-textShadow
-	
-# Positioning
-	
-## Positioning of individual `<p>` and `<div>`
-
-https://www.w3.org/TR/ttml2/#style-attribute-origin
 
 ## Alternate position specification
 

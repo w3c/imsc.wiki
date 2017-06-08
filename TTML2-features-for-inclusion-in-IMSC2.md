@@ -65,3 +65,7 @@ https://www.w3.org/TR/ttml2/#style-attribute-position
 ## Redefine initial values
 
 https://www.w3.org/TR/ttml2/#styling-vocabulary-initial
+
+## HDR
+
+[tts:luminanceGain](https://w3c.github.io/ttml2/spec/ttml2.html#style-attribute-luminanceGain)

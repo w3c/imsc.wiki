@@ -2,6 +2,8 @@ Editor's list of TTML2 features intended for inclusion in IMSC2 (albeit perhaps 
 
 All IMSC1 features (including IMSC 1.0.1 features) are intended to be supported by IMSC2.
 
+Also see [218](https://github.com/w3c/imsc/issues/218)
+
 # Japanese Script
 
 ## fontShear
@@ -15,6 +17,10 @@ https://www.w3.org/TR/ttml2/#style-attribute-ruby
 ## rubyAlign
 
 https://www.w3.org/TR/ttml2/#style-attribute-rubyAlign
+
+## rubyOverflow
+
+https://www.w3.org/TR/ttml2/#style-attribute-rubyOverflow
 
 ## rubyOverhang
 

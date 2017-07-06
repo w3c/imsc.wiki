@@ -58,6 +58,10 @@ https://www.w3.org/TR/ttml2/#style-attribute-disparity
 	
 # Text Styling	
 
+## fillLineGap
+
+https://www.w3.org/TR/ttml2/#style-attribute-fillLineGap
+
 ## textShadow
 
 https://www.w3.org/TR/ttml2/#style-attribute-textShadow
